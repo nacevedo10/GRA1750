@@ -37,7 +37,7 @@
 			display: block;
 			width: 500px;
 			margin: auto;
-			padding: 20px;
+			padding: 40px;
 			background-color: rgba(255,255,255,0.80);
 
 		}
@@ -65,11 +65,13 @@
 		}
 		@media (min-width:1000px){
 			wrapper{
-				width: 1000px;
+				max-width: 1500px;
+				width: 80%
 			}
 			article{
 				display: grid;
 				grid-template-columns: 48% 48%;
+				gap: 40px;
 			}
 			.banner{
 				width:90%;
@@ -79,26 +81,24 @@
 				text-align: center;
 			}
 			.food{
-        		width:200px;
-        		height:200px;
-        		background-color:#FFF2E6;
-        		padding:10px;
-        		border-radius:10px;
+        		width: 100%;
+    			aspect-ratio: 1 / 1;
+    			object-fit: contain;
+    			background-color: #FFF2E6;
+    			padding: 10px;
+    			border-radius: 10px;
+				border: 2px solid rgba(255,0,0,1.00);
     		}
 			.drink{
-        		width:160px;
-        		height:200px;
-        		background-color:#FFF2E6;
-        		padding:10px;
-        		border-radius:10px;
+        		width: 100%;
+    			aspect-ratio: 1 / 1;
+    			object-fit: contain;
+    			background-color: #FFF2E6;
+    			padding: 10px;
+    			border-radius: 10px;
+				border: 2px solid rgba(255,0,0,1.00);
 			}
-			.coffee{
-				width:200px;
-        		height:200px;
-        		background-color:#FFF2E6;
-        		padding:10px;
-        		border-radius:10px;
-				}
+
 			h1{
 				font-size: 80px;
 			}
@@ -111,6 +111,11 @@
 			}
 			h3{
 				text-align: center;
+				border-bottom: 3px ridge rgba(249,6,6,1.00);
+				padding-bottom: 8px;
+			}
+			li{
+				padding-bottom: 8px;
 			}
 		}
 
@@ -148,7 +153,7 @@
 			<h4>Drinks</h4>
 			<ul>
 			<li>Coffee - DKK 60<br />
-			<img src="coffee2.png" class="coffee" alt="" />	
+			<img src="coffee2.png" class="drink" alt="" />	
 				</li>
 			<li>Ice Coffee - DKK 70<br />
 			<img src="icecoffee.png" class="drink" alt="" />	
