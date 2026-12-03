@@ -9,40 +9,56 @@
 			font-family: "dark-london", sans-serif;
 			font-weight: 400;
 			font-style: normal;
-			font-size: 120px;
+			font-size: 180px;
 			display: inline;
+			margin: 0;
 		}
 		header{
 			text-align: center;
+			margin-bottom: 0;
+			padding-bottom: 0;
 		}
-		 nav {
-            padding: 15px;
+		nav {
+            padding: 0;
+			margin: 0;
         }
 		nav ul {
 			list-style: none;
-    		display: flex;
+    		display: inline-flex;
     		justify-content: center; 
     		gap: 20px;
-    		margin: 0;
-    		padding: 0;
+    		padding: 15px 30px;
+			background-color: black;
+			border-radius: 25px;
 		}
 		nav li {
             margin-right: 20px;
-        }
-		 nav :hover {
-            color: lightblue;
-        }
-		body{
-			margin: 0;
-			background-color: #e9d5ac;
-		}
-		h2,h3,h4 {
-			font-family: "celestia-antiqua-mvb", serif;
+			font-size: 30px;
+			font-family: "minute", sans-serif;
 			font-weight: 400;
 			font-style: normal;
-			font-size: 30px;
+			color: white;
+        }
+		 nav :hover {
+			transform: scale(1.1);
+        }
+		nav a {
+			color: white;
 		}
-
+		nav a:visited {
+			color: darkgray;
+		}
+		body{
+			margin: 0;
+			background: url("Glitch Noise GIF by MockoFun.gif");
+			background-repeat: repeat;
+		}
+		h2,h3,h4 {
+			font-family: "minute", sans-serif;
+			font-weight: 400;
+			font-style: normal;
+			font-size: 40px;
+		}
 		main{
 			text-align: center;
 		}
@@ -53,11 +69,11 @@
 			margin-bottom: 200px;
 			
 		}
-		.polaroid img{
+		.gallery img{
 			width: 100%;
 			display: block;
 		}
-		.polaroid p{
+		.gallery p{
 			font-family: "minute", sans-serif;
 			font-weight: 400;
 			font-style: normal;
@@ -99,20 +115,62 @@
 		.social a:hover {
 			background-color: lightblue;
 		}
-		.video {
-			position: fixed;
-			top: 0;
-			left: 0;
-			width: 100%;
-			height: 100vh;
-			overflow: hidden;
-			z-index: -1;
+		.lenny {
+			transform: rotate(-8deg);
 		}
 
-		.video iframe {
-			width: 100vw;
-			height: 100vh;
-			border: none;
+		.teddy {
+			transform: rotate(5deg);
+		}
+
+		.natalie {
+			transform: rotate(-4deg);
+		}
+
+		.jimmy {
+			transform: rotate(7deg);
+		}
+
+		.lenny:hover {
+			transform: scale(1.1);
+		}
+		.natalie:hover {
+			transform: scale(1.1);
+		}
+		.jimmy:hover {
+			transform: scale(1.1);
+		}
+		.teddy:hover {
+			transform: scale(1.1);
+		}
+		.synopsis2{
+			background-image: url("note 3.png");
+			background-size: 100% 100%;
+			width: 1200px;
+			height: 850px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			margin: 0 auto; 
+			
+		}
+		.synopsis2 p{
+			font-family: "minute", sans-serif;
+			font-weight: 400;
+			font-style: normal;
+			font-size: 35px;
+			color: black;
+			text-align: center;
+			max-width: 400px; 
+			transform: rotate(-7deg);
+		}
+		html{
+			scroll-behavior: smooth;
+		}
+		footer{
+			background-color: black;
+			color: white;
+			padding: 5px;
 		}
 	</style>
 </head>
@@ -122,44 +180,67 @@
 		<h1>Memento</h1>
 		<nav>
         <ul>
-            <li>Home</li>
-            <li>Tickets</li>
-            <li>Synopsis</li>
-			<li>Gallery</li>
-			<li>Reviews</li>
+			<div class="home">
+			<li><a href="#home">Home</a></li>
+			</div>
+            <div class="trailer">
+			<li><a href="#trailer">Trailer</a></li>
+			</div>
+            <div class="synopsis">
+			<li><a href="#synopsis">Synopsis</a></li>
+			</div>
+			<div class="gallery1">
+			<li><a href="#gallery">Gallery</a></li>
+			</div>
+			<div class="review">
+			<li><a href="#reviews">Reviews</a></li>
+			</div>
         </ul>
     </nav>
 		
 	</header>
 	<wrapper>
 		<main>
-			 <iframe width="560" height="315" src="https://www.youtube.com/embed/0vS0E9bBSL0?si=EyComxkylaWSJ9A4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			<div id="trailer">
+			<h2>Trailer</h2>
+			</div>
+			 <iframe width="1000" height="500" src="https://www.youtube.com/embed/0vS0E9bBSL0?si=EyComxkylaWSJ9A4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			<div id="synopsis">
+			<h2>Synopsis</h2>
+			</div>
+			<div class="synopsis2">
+			<p>A former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer.</p>
+			</div>
+			<div id="gallery">
 			<h2>Gallery</h2>
+			</div>
 			<div class="gallery">
-			<div class="polaroid">
+			<div class="lenny">
 				<img src="lenny.png" alt="lenny">
 				<p>Lenny</p>
     		</div>
-			<div class="polaroid">
+			<div class="teddy">
 				<img src="teddy.png" alt="teddy">
 				<p>Teddy</p>
     		</div>
-			<div class="polaroid">
+			<div class="natalie">
 				<img src="natalie.png" alt="natalie">
 				<p>Natalie</p>
     		</div>
-			<div class="polaroid">
+			<div class="jimmy">
 				<img src="jimmy.png" alt="jimmy">
 				<p>????</p>
     		</div>
 			</div>
-			<h3>Reviews</h3>
+			<div id="reviews">
+			<h2>Reviews</h2>
+			</div>
 			<ul class="reviews">
 				<li>"A thrilling puzzle box that rewards careful attention."</li>
 				<li>"One of the smartest screenplays of the 21st century."</li>
 				<li>"An unforgettable exploration of memory and identity."</li>
 			</ul>
-			<h4>Follow Us</h4>
+			<h2>Follow Us</h2>
 			<div class="social">
 			<a href="https://facebook.com">
 				<img src="facebook 4.png" alt="Facebook">
@@ -171,10 +252,6 @@
 				<img src="x 4.png" alt="Facebook">
 			</a>
 			</div>
-			<div class="video">
-			<iframe width="560" height="315" src="https://www.youtube.com/embed/2sr12jmoZv0?si=GXA0R9BAB5HbYzJ7&amp;start=46" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-			</div>
-			
 		</main>
 		<footer>
 		<p>&copy; Nathaly Acevedo, 2026. This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p>
